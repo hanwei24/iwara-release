@@ -1,0 +1,11 @@
+{
+  "tag_name": "v0.1.0",
+  "html_url": "https://github.com/hanwei24/iwara-release/releases/tag/v0.1.0",
+  "body": "自动构建 v0.1.0",
+  "assets": [
+    {
+      "name": "iwara.apk",
+      "browser_download_url": "https://github.com/hanwei24/iwara-release/releases/download/v0.1.0/iwara.apk"
+    }
+  ]
+}
